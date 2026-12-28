@@ -1,5 +1,5 @@
 mypy
-pyairnow==1.4.1
+pyairnow==1.4.2
 pytest-cov
 pytest-homeassistant-custom-component
 ruff
